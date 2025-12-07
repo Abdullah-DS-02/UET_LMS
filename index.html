@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UET Lahore | Student Login</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="logo-area">
+            <img src="uet-logo.png" alt="UET Lahore Logo" class="logo">
+            <h1>Welcome, UETian!</h1>
+        </div>
+        
+        <form class="login-form">
+            <h2>Sign In</h2>
+            
+            <div class="input-group">
+                <label for="username">Student ID / Registration No.</label>
+                <input type="text" id="username" name="username" placeholder="e.g., 2021-CS-123" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+            </div>
+            
+            <div class="options">
+                <label>
+                    <input type="checkbox" checked> Remember Me
+                </label>
+                <a href="#" class="forgot-link">Forgot Password?</a>
+            </div>
+
+            <button type="submit" class="login-button">LOG IN</button>
+        </form>
+    </div>
+
+</body>
+</html>

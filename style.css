@@ -1,0 +1,150 @@
+/* --- 1. Global Reset and Variables --- */
+:root {
+    --uet-blue: #1b499e; /* UET's deep blue */
+    --uet-gold: #ffc400; /* UET's gold/yellow */
+    --text-color: #333;
+    --bg-color: #f4f7f6;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif; /* Using the linked Google Font */
+}
+
+body {
+    background: linear-gradient(135deg, var(--uet-blue), #0d2856);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: var(--text-color);
+}
+
+/* --- 2. Login Container Layout --- */
+.login-container {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2); /* Soft, interactive shadow */
+    overflow: hidden;
+    max-width: 450px;
+    width: 90%;
+    transition: transform 0.3s ease-in-out; /* Smooth transition for hover effect */
+}
+
+/* Interactive Hover Effect */
+.login-container:hover {
+    transform: translateY(-5px); /* Lift the box slightly on hover */
+}
+
+/* --- 3. Logo and Header Area --- */
+.logo-area {
+    background-color: var(--uet-blue);
+    padding: 30px 20px;
+    text-align: center;
+    color: #fff;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+    border: 3px solid var(--uet-gold); /* Gold border around the logo */
+}
+
+.logo-area h1 {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+/* --- 4. Form Styling --- */
+.login-form {
+    padding: 40px;
+}
+
+.login-form h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--uet-blue);
+    font-size: 1.8rem;
+    border-bottom: 2px solid var(--uet-gold);
+    padding-bottom: 10px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700;
+    color: var(--uet-blue);
+}
+
+/* --- 5. Interactive Input Fields --- */
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth hover/focus transition */
+}
+
+/* Interactive Focus State */
+.login-form input:focus {
+    border-color: var(--uet-gold); /* Gold border when active */
+    box-shadow: 0 0 10px rgba(255, 196, 0, 0.4); /* Subtle gold glow */
+    outline: none; /* Remove default browser outline */
+}
+
+/* --- 6. Options and Links --- */
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    font-size: 0.9rem;
+}
+
+.forgot-link {
+    color: var(--uet-blue);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.forgot-link:hover {
+    color: var(--uet-gold); /* Change color on hover */
+    text-decoration: underline;
+}
+
+/* --- 7. Interactive Login Button --- */
+.login-button {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--uet-blue);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease, transform 0.1s ease; /* Smooth transition for hover/click */
+}
+
+/* Interactive Hover State */
+.login-button:hover {
+    background-color: #0d2856; /* Darker blue on hover */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Interactive Active/Click State */
+.login-button:active {
+    background-color: var(--uet-gold); /* Flash gold color on click */
+    transform: scale(0.98); /* Slightly push button down on click */
+}
